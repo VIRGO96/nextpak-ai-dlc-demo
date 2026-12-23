@@ -50,5 +50,8 @@ npm test           # API and web tests
 npm run typecheck
 ```
 
+Other ports: `PORT=4101 API_URL=http://localhost:4101 npm run dev` runs the API on 4101 and
+points the app's `/api` proxy at it.
+
 - `api/`: Express 5, TypeScript, Zod, Pino. Todos are kept in memory (no database yet).
 - `web/`: React, Vite, TypeScript, TanStack Query.
