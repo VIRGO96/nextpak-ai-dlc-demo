@@ -10,6 +10,9 @@ export function App() {
         <AddTodoForm />
         <TodoList />
       </ErrorBoundary>
+      <footer>
+        <small>Due dates use UTC.</small>
+      </footer>
     </main>
   );
 }

@@ -137,3 +137,9 @@ it('filters the list when Show overdue only toggle is clicked', async () => {
   expect(await screen.findByLabelText('Late task')).toBeInTheDocument();
   expect(screen.queryByLabelText('Future task')).not.toBeInTheDocument();
 });
+
+it('explains that due dates use UTC', () => {
+  mockApi([]);
+  renderApp();
+  expect(screen.getByRole('contentinfo')).toHaveTextContent('Due dates use UTC.');
+});
