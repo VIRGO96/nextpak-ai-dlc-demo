@@ -31,6 +31,7 @@ export function AddTodoForm() {
           id="new-todo"
           value={title}
           maxLength={200}
+          placeholder="What needs doing?"
           onChange={(e) => setTitle(e.target.value)}
           aria-invalid={Boolean(error)}
           aria-describedby={error ? 'new-todo-error' : undefined}

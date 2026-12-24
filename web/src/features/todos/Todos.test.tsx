@@ -137,3 +137,9 @@ it('filters the list when Show overdue only toggle is clicked', async () => {
   expect(await screen.findByLabelText('Late task')).toBeInTheDocument();
   expect(screen.queryByLabelText('Future task')).not.toBeInTheDocument();
 });
+
+it('shows an example text in the empty new todo field', async () => {
+  mockApi([]);
+  renderApp();
+  expect(await screen.findByLabelText('New todo')).toHaveAttribute('placeholder', 'What needs doing?');
+});
