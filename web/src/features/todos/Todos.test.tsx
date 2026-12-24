@@ -137,3 +137,9 @@ it('filters the list when Show overdue only toggle is clicked', async () => {
   expect(await screen.findByLabelText('Late task')).toBeInTheDocument();
   expect(screen.queryByLabelText('Future task')).not.toBeInTheDocument();
 });
+
+it('shows how many todos are left', async () => {
+  mockApi([todo('Buy milk'), todo('Call the bank')]);
+  renderApp();
+  expect(await screen.findByText('2 left')).toBeInTheDocument();
+});

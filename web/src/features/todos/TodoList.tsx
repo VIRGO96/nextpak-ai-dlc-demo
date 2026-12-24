@@ -26,6 +26,8 @@ export function TodoList() {
         <p>{showOverdueOnly ? 'No overdue todos.' : 'No todos yet. Add your first one above.'}</p>
       )}
 
+      {todos && todos.length > 0 && <p className="todos-left">{todos.length} left</p>}
+
       {todos && todos.length > 0 && (
         <ul className="todo-list">
           {todos.map((todo) => (
